@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+}
+.p1 {
+  width: 100%;
+  height: 100%;
+}
+
+
+.first {
+  width: 100%;
+  height: 25%;
+  background-color: rgb(16, 5, 241);
+}
+
+.second {
+  width: 100%;
+  height: 30%;
+  background-color: rgb(13, 96, 0); 
+}
+
+.third {
+  width: 100%;
+  height: 25%;
+  display: block; 
+}
+
+.s-child {
+  width: 100%;
+  height: 40%;
+}
+
+.s-left {
+  background-color: rgb(219, 17, 98); 
+}
+.s-middle {
+  background-color: grey;
+}
+.s-right {
+  background-color: rgb(255, 0, 0);
+}
+
+.fourth {
+  background-color: greenyellow;
+  width: 100%;
+  height: auto;
+}
+
+
+@media (min-width: 768px) {
+  .second {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .s-child {
+    height: 100%;
+    width: 50%;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .first {
+    height: 30%;
+  }
+
+  .second {
+    height: 30%;
+  }
+
+  .third {
+    height: 40%;
+    display: flex;
+  }
+
+  .third > div {
+    height: 100%;
+  }
+
+  .s-left {
+    width: 25%;
+  }
+
+  .s-middle {
+    width: 50%;
+  }
+
+  .s-right {
+    width: 25%;
+  }
+
+  .fourth {
+    height: 10%;
+  }
+}
